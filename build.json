@@ -1,0 +1,14 @@
+{
+  "target": "web",
+  "project": "Device Check",
+  "version": "266aa3d692cc3c5f",
+  "entry": "checks",
+  "assets": 0,
+  "imports": 10,
+  "textures": [
+    "full",
+    "half",
+    "full-compressed",
+    "half-compressed"
+  ]
+}
