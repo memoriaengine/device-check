@@ -1,8 +1,9 @@
 {
   "target": "web",
   "project": "Device Check",
-  "version": "266aa3d692cc3c5f",
+  "version": "0375a0525f30e4b2",
   "entry": "checks",
+  "files": 32,
   "assets": 0,
   "imports": 10,
   "textures": [
