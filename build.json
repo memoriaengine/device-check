@@ -1,7 +1,7 @@
 {
   "target": "web",
   "project": "Device Check",
-  "version": "896e81f6da4f003d",
+  "version": "a7734755a40f7786",
   "entry": "checks",
   "files": 32,
   "assets": 0,
