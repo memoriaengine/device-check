@@ -1,7 +1,7 @@
 // Keeps the app's own files on the device, as one set with the version they were built as, and the game's content
 // as the project's `player.offline` says. The build fills in the three names below.
-const version = "593ece95c18446dd";
-const files = ["./","./app/index-DaUOqbLd.js","./app/index-sfKoC-rH.css","./icon.png","./manifest.webmanifest"];
+const version = "2e5bff5fb88b17ed";
+const files = ["./","./app/index-DeqeNrqw.js","./app/index-goxREVVj.css","./icon.png","./manifest.webmanifest"];
 // "played" keeps each file of the content as it is fetched, "all" does too and fetches the rest itself, and "none"
 // keeps nothing of it.
 const offline = "all";
