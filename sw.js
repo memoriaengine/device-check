@@ -1,7 +1,7 @@
 // Keeps the app's own files on the device, as one set with the version they were built as, and the game's content
 // as the project's `player.offline` says. The build fills in the three names below.
-const version = "a9c363f9f03798bc";
-const files = ["./","./app/index-BXk2Q-yc.js","./app/index-fujC1ieN.css","./icon.png","./manifest.webmanifest"];
+const version = "896e81f6da4f003d";
+const files = ["./","./app/index-Ciaf16MI.css","./app/index-Db3zz5m6.js","./icon.png","./manifest.webmanifest"];
 // "played" keeps each file of the content as it is fetched, "all" does too and fetches the rest itself, and "none"
 // keeps nothing of it.
 const offline = "all";
@@ -105,6 +105,8 @@ self.addEventListener("message", (event) => {
     // The fetching goes on for the set, and nothing a page asks next waits for more than the taking of it.
     event.waitUntil(choosing.then((changed) => changed && going()));
   }
+  // A page asks which build these files are, and is answered through the port it sends.
+  if (event.data === "build-version") event.ports?.[0]?.postMessage(version);
   // A page asks what a download of the browser's would have to fetch, and is answered through the port it sends.
   if (event.data === "missing-content") {
     const [port] = event.ports ?? [];
